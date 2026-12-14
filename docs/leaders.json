@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T15:14:11",
-  "universe_scanned": 1383,
+  "as_of": "2026-12-14",
+  "generated_at": "2026-12-14T14:26:14",
+  "universe_scanned": 1376,
   "market": {
     "light": "red",
     "score": 0.0,
     "position_factor": 0.0,
-    "index_close": 85259.23,
-    "breadth_pct": 0.15,
+    "index_close": 85754.32,
+    "breadth_pct": 0.148,
     "trend_signal": 0,
     "signals": {
       "trend": 0,
@@ -21,65 +21,25 @@
   },
   "counts": {
     "LEADERS": 2,
-    "READY": 29,
+    "READY": 34,
     "BREAKOUT": 0
   },
   "LEADERS": [
     {
-      "stock_id": "2597",
-      "name": "潤弘",
-      "industry": "建材營造",
-      "close": 202.0,
-      "rs_rating": 89,
-      "dist_52w_high": -0.0312,
-      "rs_line_new_high": false,
-      "grade": "B",
-      "is_vcp": true,
-      "pivot_high": 208.5,
-      "stop": 188.0,
-      "risk_pct": 0.0983,
-      "reward_risk": 0.0,
-      "pivot_width": 0.0983,
-      "seq_clean": false,
-      "vol_contraction": false,
-      "breakout_status": "待突破",
-      "contractions": [
-        0.2366,
-        0.0578,
-        0.0486,
-        0.069,
-        0.113,
-        0.071
-      ],
-      "avg_turnover_50": 97893293.0,
-      "avg_vol": 533520.0,
-      "trend_price_ok": true,
-      "inst_net_buy": true,
-      "trust_streak": 0,
-      "margin_overheat": false,
-      "eps_yoy": 0.0519,
-      "roe": 0.4481,
-      "rev_3m_yoy": 0.2054,
-      "fundamental_ok": false,
-      "group_rank": 8,
-      "group_real": true,
-      "group_top": true
-    },
-    {
       "stock_id": "2412",
       "name": "中華電",
       "industry": "電子工業",
-      "close": 168.5,
-      "rs_rating": 91,
-      "dist_52w_high": -0.0146,
+      "close": 169.0,
+      "rs_rating": 92,
+      "dist_52w_high": -0.0117,
       "rs_line_new_high": false,
       "grade": "C",
       "is_vcp": true,
-      "pivot_high": 170.5,
+      "pivot_high": 171.0,
       "stop": 157.5,
-      "risk_pct": 0.0762,
-      "reward_risk": 0.04,
-      "pivot_width": 0.0762,
+      "risk_pct": 0.0789,
+      "reward_risk": 0.0,
+      "pivot_width": 0.0789,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
@@ -87,16 +47,52 @@
         0.0643,
         0.0762
       ],
-      "avg_turnover_50": 3167888293.0,
-      "avg_vol": 19631905.0,
+      "avg_turnover_50": 3177328482.0,
+      "avg_vol": 19654976.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
-      "trust_streak": 5,
+      "trust_streak": 6,
       "margin_overheat": false,
       "eps_yoy": 0.0534,
       "roe": 0.1134,
       "rev_3m_yoy": 0.1669,
       "fundamental_ok": false,
+      "group_rank": 29,
+      "group_real": true,
+      "group_top": false
+    },
+    {
+      "stock_id": "3045",
+      "name": "台灣大",
+      "industry": "電子工業",
+      "close": 130.0,
+      "rs_rating": 88,
+      "dist_52w_high": -0.0476,
+      "rs_line_new_high": false,
+      "grade": "C",
+      "is_vcp": true,
+      "pivot_high": 131.5,
+      "stop": 120.5,
+      "risk_pct": 0.0837,
+      "reward_risk": 0.45,
+      "pivot_width": 0.0837,
+      "seq_clean": false,
+      "vol_contraction": false,
+      "breakout_status": "待突破",
+      "contractions": [
+        0.1099,
+        0.0766
+      ],
+      "avg_turnover_50": 1310856436.0,
+      "avg_vol": 10258278.0,
+      "trend_price_ok": true,
+      "inst_net_buy": true,
+      "trust_streak": 1,
+      "margin_overheat": false,
+      "eps_yoy": 0.367,
+      "roe": 0.211,
+      "rev_3m_yoy": 0.0869,
+      "fundamental_ok": true,
       "group_rank": 29,
       "group_real": true,
       "group_top": false
@@ -107,9 +103,9 @@
       "stock_id": "2033",
       "name": "佳大",
       "industry": "鋼鐵工業",
-      "close": 67.4,
+      "close": 70.5,
       "rs_rating": 99,
-      "dist_52w_high": -0.1957,
+      "dist_52w_high": -0.1587,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
@@ -124,8 +120,8 @@
       "contractions": [
         0.2649
       ],
-      "avg_turnover_50": 208131834.0,
-      "avg_vol": 3084545.0,
+      "avg_turnover_50": 206008565.0,
+      "avg_vol": 3024433.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
       "trust_streak": 0,
@@ -134,7 +130,7 @@
       "roe": 0.0255,
       "rev_3m_yoy": -0.1419,
       "fundamental_ok": false,
-      "group_rank": 3,
+      "group_rank": 4,
       "group_real": true,
       "group_top": true,
       "ready_tier": 1
@@ -143,9 +139,9 @@
       "stock_id": "2466",
       "name": "冠西電",
       "industry": "電子工業",
-      "close": 371.0,
+      "close": 383.0,
       "rs_rating": 99,
-      "dist_52w_high": -0.2222,
+      "dist_52w_high": -0.1971,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
@@ -162,8 +158,8 @@
         0.1792,
         0.324
       ],
-      "avg_turnover_50": 975208696.0,
-      "avg_vol": 3076438.0,
+      "avg_turnover_50": 983955700.0,
+      "avg_vol": 3056376.0,
       "trend_price_ok": true,
       "inst_net_buy": false,
       "trust_streak": 0,
@@ -181,59 +177,95 @@
       "stock_id": "4174",
       "name": "浩鼎",
       "industry": "生技醫療業",
-      "close": 106.0,
+      "close": 116.5,
       "rs_rating": 99,
-      "dist_52w_high": -0.032,
+      "dist_52w_high": 0.0,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
-      "pivot_high": 109.5,
-      "stop": 53.7,
-      "risk_pct": 0.5096,
+      "pivot_high": 116.5,
+      "stop": 61.5,
+      "risk_pct": 0.4721,
       "reward_risk": 0.0,
-      "pivot_width": 0.5096,
+      "pivot_width": 0.4721,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "已延伸",
       "contractions": [
         0.353
       ],
-      "avg_turnover_50": 115309619.0,
-      "avg_vol": 1841781.0,
+      "avg_turnover_50": 122880619.0,
+      "avg_vol": 1863050.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
-      "trust_streak": 3,
+      "trust_streak": 4,
       "margin_overheat": false,
       "eps_yoy": 0.0562,
       "roe": -1.2902,
       "rev_3m_yoy": -0.3376,
       "fundamental_ok": false,
-      "group_rank": 19,
+      "group_rank": 17,
       "group_real": true,
       "group_top": false,
+      "ready_tier": 3
+    },
+    {
+      "stock_id": "6590",
+      "name": "普鴻",
+      "industry": "資訊服務業",
+      "close": 186.0,
+      "rs_rating": 99,
+      "dist_52w_high": 0.0,
+      "rs_line_new_high": false,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 186.0,
+      "stop": 85.0,
+      "risk_pct": 0.543,
+      "reward_risk": 0.0,
+      "pivot_width": 0.543,
+      "seq_clean": false,
+      "vol_contraction": false,
+      "breakout_status": "已延伸",
+      "contractions": [
+        0.299
+      ],
+      "avg_turnover_50": 53459714.0,
+      "avg_vol": 496284.0,
+      "trend_price_ok": true,
+      "inst_net_buy": true,
+      "trust_streak": 0,
+      "margin_overheat": false,
+      "eps_yoy": -0.1757,
+      "roe": 0.1926,
+      "rev_3m_yoy": 0.2009,
+      "fundamental_ok": false,
+      "group_rank": 1,
+      "group_real": true,
+      "group_top": true,
       "ready_tier": 3
     },
     {
       "stock_id": "8099",
       "name": "大世科",
       "industry": "資訊服務業",
-      "close": 177.0,
+      "close": 174.0,
       "rs_rating": 99,
-      "dist_52w_high": -0.1671,
+      "dist_52w_high": -0.1812,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
       "pivot_high": 212.5,
-      "stop": 161.0,
-      "risk_pct": 0.2424,
+      "stop": 171.5,
+      "risk_pct": 0.1929,
       "reward_risk": 0.0,
-      "pivot_width": 0.2424,
+      "pivot_width": 0.1929,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [],
-      "avg_turnover_50": 402897862.0,
-      "avg_vol": 2508321.0,
+      "avg_turnover_50": 415385149.0,
+      "avg_vol": 2577189.0,
       "trend_price_ok": true,
       "inst_net_buy": false,
       "trust_streak": 0,
@@ -242,7 +274,7 @@
       "roe": 0.2014,
       "rev_3m_yoy": 0.2532,
       "fundamental_ok": false,
-      "group_rank": 2,
+      "group_rank": 1,
       "group_real": true,
       "group_top": true,
       "ready_tier": 2
@@ -251,17 +283,17 @@
       "stock_id": "2254",
       "name": "巨鎧精密-創",
       "industry": "汽車工業",
-      "close": 124.5,
+      "close": 127.5,
       "rs_rating": 98,
-      "dist_52w_high": 0.0,
+      "dist_52w_high": -0.0039,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
-      "pivot_high": 124.5,
-      "stop": 111.0,
-      "risk_pct": 0.1084,
+      "pivot_high": 128.0,
+      "stop": 111.5,
+      "risk_pct": 0.1289,
       "reward_risk": 0.0,
-      "pivot_width": 0.1084,
+      "pivot_width": 0.1289,
       "seq_clean": false,
       "vol_contraction": true,
       "breakout_status": "待突破",
@@ -269,8 +301,8 @@
         0.1585,
         0.0982
       ],
-      "avg_turnover_50": 332628305.0,
-      "avg_vol": 3164460.0,
+      "avg_turnover_50": 334227574.0,
+      "avg_vol": 3165931.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
       "trust_streak": 0,
@@ -288,23 +320,23 @@
       "stock_id": "2468",
       "name": "華經",
       "industry": "電子工業",
-      "close": 70.7,
+      "close": 72.3,
       "rs_rating": 98,
-      "dist_52w_high": -0.1502,
+      "dist_52w_high": -0.131,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
       "pivot_high": 83.2,
-      "stop": 62.1,
-      "risk_pct": 0.2536,
+      "stop": 67.0,
+      "risk_pct": 0.1947,
       "reward_risk": 0.0,
-      "pivot_width": 0.2536,
+      "pivot_width": 0.1947,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [],
-      "avg_turnover_50": 2018258704.0,
-      "avg_vol": 30873189.0,
+      "avg_turnover_50": 2094154925.0,
+      "avg_vol": 31906709.0,
       "trend_price_ok": true,
       "inst_net_buy": false,
       "trust_streak": 0,
@@ -316,7 +348,7 @@
       "group_rank": 29,
       "group_real": true,
       "group_top": false,
-      "ready_tier": 3
+      "ready_tier": 2
     },
     {
       "stock_id": "6108",
@@ -358,9 +390,9 @@
       "stock_id": "6140",
       "name": "訊達",
       "industry": "資訊服務業",
-      "close": 38.35,
+      "close": 39.7,
       "rs_rating": 98,
-      "dist_52w_high": -0.1333,
+      "dist_52w_high": -0.1028,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
@@ -368,15 +400,15 @@
       "stop": 35.85,
       "risk_pct": 0.1898,
       "reward_risk": 0.0,
-      "pivot_width": 0.3277,
+      "pivot_width": 0.2847,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [
         0.1701
       ],
-      "avg_turnover_50": 209127015.0,
-      "avg_vol": 5770046.0,
+      "avg_turnover_50": 223244796.0,
+      "avg_vol": 6122583.0,
       "trend_price_ok": true,
       "inst_net_buy": false,
       "trust_streak": 0,
@@ -385,77 +417,7 @@
       "roe": 0.0251,
       "rev_3m_yoy": 0.5891,
       "fundamental_ok": false,
-      "group_rank": 2,
-      "group_real": true,
-      "group_top": true,
-      "ready_tier": 3
-    },
-    {
-      "stock_id": "6870",
-      "name": "騰雲",
-      "industry": "數位雲端類",
-      "close": 569.0,
-      "rs_rating": 98,
-      "dist_52w_high": -0.1742,
-      "rs_line_new_high": false,
-      "grade": "",
-      "is_vcp": false,
-      "pivot_high": 689.0,
-      "stop": 486.5,
-      "risk_pct": 0.2939,
-      "reward_risk": 0.0,
-      "pivot_width": 0.2939,
-      "seq_clean": false,
-      "vol_contraction": false,
-      "breakout_status": "待突破",
-      "contractions": [],
-      "avg_turnover_50": 181077348.0,
-      "avg_vol": 380931.0,
-      "trend_price_ok": true,
-      "inst_net_buy": false,
-      "trust_streak": 0,
-      "margin_overheat": false,
-      "eps_yoy": 0.9405,
-      "roe": 0.1681,
-      "rev_3m_yoy": 0.2604,
-      "fundamental_ok": true,
-      "group_rank": 26,
-      "group_real": true,
-      "group_top": false,
-      "ready_tier": 3
-    },
-    {
-      "stock_id": "6221",
-      "name": "晉泰",
-      "industry": "資訊服務業",
-      "close": 41.45,
-      "rs_rating": 97,
-      "dist_52w_high": -0.1283,
-      "rs_line_new_high": false,
-      "grade": "",
-      "is_vcp": false,
-      "pivot_high": 43.2,
-      "stop": 30.6,
-      "risk_pct": 0.2917,
-      "reward_risk": 0.35,
-      "pivot_width": 0.2917,
-      "seq_clean": false,
-      "vol_contraction": false,
-      "breakout_status": "待突破",
-      "contractions": [
-        0.387
-      ],
-      "avg_turnover_50": 253336899.0,
-      "avg_vol": 6455672.0,
-      "trend_price_ok": true,
-      "inst_net_buy": true,
-      "trust_streak": 0,
-      "margin_overheat": false,
-      "eps_yoy": -0.3065,
-      "roe": 0.1164,
-      "rev_3m_yoy": 0.4078,
-      "fundamental_ok": false,
-      "group_rank": 2,
+      "group_rank": 1,
       "group_real": true,
       "group_top": true,
       "ready_tier": 3
@@ -464,25 +426,25 @@
       "stock_id": "6690",
       "name": "安碁資訊",
       "industry": "數位雲端類",
-      "close": 298.0,
-      "rs_rating": 97,
-      "dist_52w_high": -0.0859,
+      "close": 327.5,
+      "rs_rating": 98,
+      "dist_52w_high": 0.0,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
-      "pivot_high": 326.0,
-      "stop": 195.0,
-      "risk_pct": 0.4018,
+      "pivot_high": 327.5,
+      "stop": 209.5,
+      "risk_pct": 0.3603,
       "reward_risk": 0.0,
-      "pivot_width": 0.4018,
+      "pivot_width": 0.3603,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [
         0.2768
       ],
-      "avg_turnover_50": 270787935.0,
-      "avg_vol": 1170263.0,
+      "avg_turnover_50": 276161550.0,
+      "avg_vol": 1185724.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
       "trust_streak": 0,
@@ -491,70 +453,68 @@
       "roe": 0.1088,
       "rev_3m_yoy": 0.0844,
       "fundamental_ok": false,
-      "group_rank": 26,
+      "group_rank": 25,
       "group_real": true,
       "group_top": false,
       "ready_tier": 3
     },
     {
-      "stock_id": "6782",
-      "name": "視陽",
-      "industry": "生技醫療業",
-      "close": 337.5,
-      "rs_rating": 97,
-      "dist_52w_high": -0.0398,
-      "rs_line_new_high": true,
+      "stock_id": "6870",
+      "name": "騰雲",
+      "industry": "數位雲端類",
+      "close": 590.0,
+      "rs_rating": 98,
+      "dist_52w_high": -0.1437,
+      "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
-      "pivot_high": 351.5,
-      "stop": 301.0,
-      "risk_pct": 0.1437,
+      "pivot_high": 689.0,
+      "stop": 512.0,
+      "risk_pct": 0.2569,
       "reward_risk": 0.0,
-      "pivot_width": 0.1437,
+      "pivot_width": 0.2569,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
-      "contractions": [
-        0.1033
-      ],
-      "avg_turnover_50": 195559306.0,
-      "avg_vol": 684934.0,
+      "contractions": [],
+      "avg_turnover_50": 184949299.0,
+      "avg_vol": 386377.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
-      "trust_streak": 2,
+      "trust_streak": 0,
       "margin_overheat": false,
-      "eps_yoy": 0.5642,
-      "roe": 0.2342,
-      "rev_3m_yoy": 0.274,
+      "eps_yoy": 0.9405,
+      "roe": 0.1681,
+      "rev_3m_yoy": 0.2604,
       "fundamental_ok": true,
-      "group_rank": 19,
+      "group_rank": 25,
       "group_real": true,
       "group_top": false,
-      "ready_tier": 1
+      "ready_tier": 3
     },
     {
       "stock_id": "7765",
       "name": "中華資安",
       "industry": "數位雲端",
-      "close": 416.0,
-      "rs_rating": 97,
-      "dist_52w_high": -0.0957,
-      "rs_line_new_high": true,
+      "close": 457.5,
+      "rs_rating": 98,
+      "dist_52w_high": -0.0054,
+      "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
       "pivot_high": 460.0,
       "stop": 346.5,
       "risk_pct": 0.2467,
       "reward_risk": 0.0,
-      "pivot_width": 0.3652,
+      "pivot_width": 0.3217,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [
         0.2169
       ],
-      "avg_turnover_50": 1045363304.0,
-      "avg_vol": 2901073.0,
+      "avg_turnover_50": 1152812588.0,
+      "avg_vol": 3151357.0,
       "trend_price_ok": true,
       "inst_net_buy": false,
       "trust_streak": 0,
@@ -563,103 +523,32 @@
       "roe": 0.2354,
       "rev_3m_yoy": 0.3112,
       "fundamental_ok": false,
-      "group_rank": 16,
+      "group_rank": 15,
       "group_real": true,
       "group_top": false,
       "ready_tier": 3
     },
     {
-      "stock_id": "2355",
-      "name": "敬鵬",
-      "industry": "電子零組件業",
-      "close": 60.1,
-      "rs_rating": 96,
-      "dist_52w_high": -0.2285,
-      "rs_line_new_high": false,
-      "grade": "",
-      "is_vcp": false,
-      "pivot_high": 77.9,
-      "stop": 59.7,
-      "risk_pct": 0.2336,
-      "reward_risk": 0.0,
-      "pivot_width": 0.2336,
-      "seq_clean": false,
-      "vol_contraction": false,
-      "breakout_status": "待突破",
-      "contractions": [],
-      "avg_turnover_50": 2201255255.0,
-      "avg_vol": 35029119.0,
-      "trend_price_ok": true,
-      "inst_net_buy": false,
-      "trust_streak": 0,
-      "margin_overheat": false,
-      "eps_yoy": 6.0526,
-      "roe": 0.0672,
-      "rev_3m_yoy": 0.3032,
-      "fundamental_ok": false,
-      "group_rank": 33,
-      "group_real": true,
-      "group_top": false,
-      "ready_tier": 2
-    },
-    {
-      "stock_id": "2395",
-      "name": "研華",
-      "industry": "電腦及週邊設備業",
-      "close": 649.0,
-      "rs_rating": 96,
-      "dist_52w_high": -0.1393,
-      "rs_line_new_high": true,
-      "grade": "",
-      "is_vcp": false,
-      "pivot_high": 701.0,
-      "stop": 589.0,
-      "risk_pct": 0.1598,
-      "reward_risk": 0.47,
-      "pivot_width": 0.1598,
-      "seq_clean": false,
-      "vol_contraction": false,
-      "breakout_status": "待突破",
-      "contractions": [
-        0.2878,
-        0.2169
-      ],
-      "avg_turnover_50": 1649994022.0,
-      "avg_vol": 2581394.0,
-      "trend_price_ok": true,
-      "inst_net_buy": false,
-      "trust_streak": 8,
-      "margin_overheat": false,
-      "eps_yoy": 0.2145,
-      "roe": 0.2243,
-      "rev_3m_yoy": 0.4648,
-      "fundamental_ok": false,
-      "group_rank": 18,
-      "group_real": true,
-      "group_top": false,
-      "ready_tier": 1
-    },
-    {
       "stock_id": "2471",
       "name": "資通",
       "industry": "電子工業",
-      "close": 76.0,
-      "rs_rating": 96,
-      "dist_52w_high": -0.1941,
-      "rs_line_new_high": false,
+      "close": 83.6,
+      "rs_rating": 97,
+      "dist_52w_high": -0.1135,
+      "rs_line_new_high": true,
       "grade": "",
       "is_vcp": false,
       "pivot_high": 94.3,
-      "stop": 64.5,
-      "risk_pct": 0.316,
+      "stop": 66.8,
+      "risk_pct": 0.2916,
       "reward_risk": 0.0,
-      "pivot_width": 0.316,
+      "pivot_width": 0.2916,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [],
-      "avg_turnover_50": 715153313.0,
-      "avg_vol": 9942688.0,
+      "avg_turnover_50": 745870706.0,
+      "avg_vol": 10329460.0,
       "trend_price_ok": true,
       "inst_net_buy": false,
       "trust_streak": 0,
@@ -674,20 +563,57 @@
       "ready_tier": 3
     },
     {
+      "stock_id": "6221",
+      "name": "晉泰",
+      "industry": "資訊服務業",
+      "close": 45.55,
+      "rs_rating": 97,
+      "dist_52w_high": -0.0421,
+      "rs_line_new_high": false,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 45.55,
+      "stop": 35.65,
+      "risk_pct": 0.2173,
+      "reward_risk": 0.2,
+      "pivot_width": 0.2261,
+      "seq_clean": false,
+      "vol_contraction": false,
+      "breakout_status": "已延伸",
+      "contractions": [
+        0.387,
+        0.1748
+      ],
+      "avg_turnover_50": 259844656.0,
+      "avg_vol": 6586632.0,
+      "trend_price_ok": true,
+      "inst_net_buy": true,
+      "trust_streak": 0,
+      "margin_overheat": false,
+      "eps_yoy": -0.3065,
+      "roe": 0.1164,
+      "rev_3m_yoy": 0.4078,
+      "fundamental_ok": false,
+      "group_rank": 1,
+      "group_real": true,
+      "group_top": true,
+      "ready_tier": 2
+    },
+    {
       "stock_id": "6245",
       "name": "立端",
       "industry": "通信網路業",
-      "close": 111.5,
-      "rs_rating": 96,
-      "dist_52w_high": -0.0972,
+      "close": 122.5,
+      "rs_rating": 97,
+      "dist_52w_high": -0.0081,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
       "pivot_high": 123.5,
-      "stop": 72.4,
-      "risk_pct": 0.4138,
+      "stop": 74.6,
+      "risk_pct": 0.396,
       "reward_risk": 0.0,
-      "pivot_width": 0.4138,
+      "pivot_width": 0.396,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
@@ -695,8 +621,8 @@
         0.2737,
         0.2545
       ],
-      "avg_turnover_50": 340890849.0,
-      "avg_vol": 3276170.0,
+      "avg_turnover_50": 352376986.0,
+      "avg_vol": 3365185.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
       "trust_streak": 0,
@@ -711,51 +637,231 @@
       "ready_tier": 3
     },
     {
-      "stock_id": "6446",
-      "name": "藥華藥",
-      "industry": "化學生技醫療",
-      "close": 1285.0,
-      "rs_rating": 96,
-      "dist_52w_high": -0.2188,
-      "rs_line_new_high": true,
+      "stock_id": "6782",
+      "name": "視陽",
+      "industry": "生技醫療業",
+      "close": 343.0,
+      "rs_rating": 97,
+      "dist_52w_high": -0.0242,
+      "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
-      "pivot_high": 1350.0,
-      "stop": 1190.0,
-      "risk_pct": 0.1185,
-      "reward_risk": 1.84,
-      "pivot_width": 0.1185,
+      "pivot_high": 351.5,
+      "stop": 305.0,
+      "risk_pct": 0.1323,
+      "reward_risk": 0.0,
+      "pivot_width": 0.1323,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [
-        0.3161,
-        0.1192,
-        0.1115,
-        0.2589
+        0.1033
       ],
-      "avg_turnover_50": 3467053737.0,
-      "avg_vol": 2798847.0,
+      "avg_turnover_50": 198192577.0,
+      "avg_vol": 691270.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
-      "trust_streak": 6,
+      "trust_streak": 0,
       "margin_overheat": false,
-      "eps_yoy": 0.5237,
-      "roe": 0.1721,
-      "rev_3m_yoy": 0.903,
-      "fundamental_ok": false,
-      "group_rank": 25,
+      "eps_yoy": 0.5642,
+      "roe": 0.2342,
+      "rev_3m_yoy": 0.274,
+      "fundamental_ok": true,
+      "group_rank": 17,
       "group_real": true,
       "group_top": false,
       "ready_tier": 1
     },
     {
+      "stock_id": "7767",
+      "name": "仁大資訊",
+      "industry": "資訊服務業",
+      "close": 75.4,
+      "rs_rating": 97,
+      "dist_52w_high": -0.022,
+      "rs_line_new_high": false,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 77.1,
+      "stop": 60.7,
+      "risk_pct": 0.2127,
+      "reward_risk": 0.0,
+      "pivot_width": 0.2348,
+      "seq_clean": false,
+      "vol_contraction": false,
+      "breakout_status": "待突破",
+      "contractions": [
+        0.2127
+      ],
+      "avg_turnover_50": 122968490.0,
+      "avg_vol": 1912413.0,
+      "trend_price_ok": true,
+      "inst_net_buy": true,
+      "trust_streak": 0,
+      "margin_overheat": false,
+      "eps_yoy": -0.019,
+      "roe": 0.1494,
+      "rev_3m_yoy": 0.2487,
+      "fundamental_ok": false,
+      "group_rank": 1,
+      "group_real": true,
+      "group_top": true,
+      "ready_tier": 2
+    },
+    {
+      "stock_id": "2395",
+      "name": "研華",
+      "industry": "電腦及週邊設備業",
+      "close": 676.0,
+      "rs_rating": 96,
+      "dist_52w_high": -0.1034,
+      "rs_line_new_high": true,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 710.0,
+      "stop": 589.0,
+      "risk_pct": 0.1704,
+      "reward_risk": 0.36,
+      "pivot_width": 0.1704,
+      "seq_clean": false,
+      "vol_contraction": false,
+      "breakout_status": "待突破",
+      "contractions": [
+        0.2878,
+        0.2169
+      ],
+      "avg_turnover_50": 1702998363.0,
+      "avg_vol": 2660826.0,
+      "trend_price_ok": true,
+      "inst_net_buy": true,
+      "trust_streak": 9,
+      "margin_overheat": false,
+      "eps_yoy": 0.2145,
+      "roe": 0.2243,
+      "rev_3m_yoy": 0.4648,
+      "fundamental_ok": false,
+      "group_rank": 23,
+      "group_real": true,
+      "group_top": false,
+      "ready_tier": 1
+    },
+    {
+      "stock_id": "6416",
+      "name": "瑞祺電通",
+      "industry": "電子工業",
+      "close": 133.0,
+      "rs_rating": 96,
+      "dist_52w_high": -0.0567,
+      "rs_line_new_high": true,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 141.0,
+      "stop": 112.5,
+      "risk_pct": 0.2021,
+      "reward_risk": 0.0,
+      "pivot_width": 0.2447,
+      "seq_clean": false,
+      "vol_contraction": false,
+      "breakout_status": "待突破",
+      "contractions": [
+        0.2021
+      ],
+      "avg_turnover_50": 161172590.0,
+      "avg_vol": 1331663.0,
+      "trend_price_ok": true,
+      "inst_net_buy": false,
+      "trust_streak": 0,
+      "margin_overheat": false,
+      "eps_yoy": 1.0667,
+      "roe": 0.1084,
+      "rev_3m_yoy": 0.7681,
+      "fundamental_ok": false,
+      "group_rank": 29,
+      "group_real": true,
+      "group_top": false,
+      "ready_tier": 2
+    },
+    {
+      "stock_id": "3147",
+      "name": "大綜",
+      "industry": "資訊服務業",
+      "close": 308.5,
+      "rs_rating": 95,
+      "dist_52w_high": -0.1478,
+      "rs_line_new_high": true,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 318.0,
+      "stop": 274.0,
+      "risk_pct": 0.1384,
+      "reward_risk": 1.0,
+      "pivot_width": 0.1384,
+      "seq_clean": false,
+      "vol_contraction": true,
+      "breakout_status": "待突破",
+      "contractions": [
+        0.4116
+      ],
+      "avg_turnover_50": 480952132.0,
+      "avg_vol": 1616096.0,
+      "trend_price_ok": true,
+      "inst_net_buy": true,
+      "trust_streak": 0,
+      "margin_overheat": false,
+      "eps_yoy": 0.0339,
+      "roe": 0.2436,
+      "rev_3m_yoy": 3.4807,
+      "fundamental_ok": false,
+      "group_rank": 1,
+      "group_real": true,
+      "group_top": true,
+      "ready_tier": 1
+    },
+    {
+      "stock_id": "3564",
+      "name": "其陽",
+      "industry": "通信網路業",
+      "close": 66.1,
+      "rs_rating": 95,
+      "dist_52w_high": -0.1222,
+      "rs_line_new_high": false,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 66.1,
+      "stop": 42.55,
+      "risk_pct": 0.3563,
+      "reward_risk": 0.39,
+      "pivot_width": 0.3563,
+      "seq_clean": false,
+      "vol_contraction": false,
+      "breakout_status": "已延伸",
+      "contractions": [
+        0.3712,
+        0.3478,
+        0.1722
+      ],
+      "avg_turnover_50": 98437897.0,
+      "avg_vol": 1633962.0,
+      "trend_price_ok": true,
+      "inst_net_buy": false,
+      "trust_streak": 0,
+      "margin_overheat": false,
+      "eps_yoy": 0.2,
+      "roe": 0.0156,
+      "rev_3m_yoy": 0.5959,
+      "fundamental_ok": false,
+      "group_rank": 9,
+      "group_real": true,
+      "group_top": true,
+      "ready_tier": 3
+    },
+    {
       "stock_id": "4916",
       "name": "事欣科",
       "industry": "電腦及週邊設備業",
-      "close": 105.0,
+      "close": 102.5,
       "rs_rating": 95,
-      "dist_52w_high": -0.1765,
+      "dist_52w_high": -0.1961,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
@@ -778,8 +884,8 @@
         0.2667,
         0.3306
       ],
-      "avg_turnover_50": 1214266554.0,
-      "avg_vol": 11455619.0,
+      "avg_turnover_50": 1286404576.0,
+      "avg_vol": 12123574.0,
       "trend_price_ok": true,
       "inst_net_buy": false,
       "trust_streak": 0,
@@ -788,7 +894,7 @@
       "roe": 0.1855,
       "rev_3m_yoy": 0.5313,
       "fundamental_ok": false,
-      "group_rank": 18,
+      "group_rank": 23,
       "group_real": true,
       "group_top": false,
       "ready_tier": 2
@@ -797,25 +903,25 @@
       "stock_id": "6150",
       "name": "撼訊",
       "industry": "電腦及週邊設備業",
-      "close": 88.0,
+      "close": 89.0,
       "rs_rating": 95,
-      "dist_52w_high": -0.0435,
+      "dist_52w_high": -0.0729,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
-      "pivot_high": 92.0,
+      "pivot_high": 96.0,
       "stop": 75.2,
-      "risk_pct": 0.1826,
+      "risk_pct": 0.2167,
       "reward_risk": 0.0,
-      "pivot_width": 0.2348,
+      "pivot_width": 0.2229,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [
         0.1588
       ],
-      "avg_turnover_50": 187777771.0,
-      "avg_vol": 2411921.0,
+      "avg_turnover_50": 213923619.0,
+      "avg_vol": 2695495.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
       "trust_streak": 0,
@@ -824,198 +930,126 @@
       "roe": 0.1375,
       "rev_3m_yoy": -0.036,
       "fundamental_ok": false,
-      "group_rank": 18,
+      "group_rank": 23,
       "group_real": true,
       "group_top": false,
       "ready_tier": 2
     },
     {
-      "stock_id": "7767",
-      "name": "仁大資訊",
-      "industry": "資訊服務業",
-      "close": 68.6,
-      "rs_rating": 95,
-      "dist_52w_high": -0.1102,
-      "rs_line_new_high": false,
-      "grade": "",
-      "is_vcp": false,
-      "pivot_high": 77.1,
-      "stop": 60.7,
-      "risk_pct": 0.2127,
-      "reward_risk": 0.0,
-      "pivot_width": 0.2607,
-      "seq_clean": false,
-      "vol_contraction": false,
-      "breakout_status": "待突破",
-      "contractions": [
-        0.2127
-      ],
-      "avg_turnover_50": 115209157.0,
-      "avg_vol": 1805111.0,
-      "trend_price_ok": true,
-      "inst_net_buy": false,
-      "trust_streak": 0,
-      "margin_overheat": false,
-      "eps_yoy": -0.019,
-      "roe": 0.1494,
-      "rev_3m_yoy": 0.2487,
-      "fundamental_ok": false,
-      "group_rank": 2,
-      "group_real": true,
-      "group_top": true,
-      "ready_tier": 3
-    },
-    {
       "stock_id": "8415",
       "name": "大國鋼",
       "industry": "鋼鐵工業",
-      "close": 50.7,
+      "close": 51.0,
       "rs_rating": 95,
-      "dist_52w_high": -0.0231,
+      "dist_52w_high": -0.0192,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
-      "pivot_high": 51.9,
-      "stop": 42.65,
-      "risk_pct": 0.1782,
+      "pivot_high": 52.0,
+      "stop": 42.75,
+      "risk_pct": 0.1779,
       "reward_risk": 0.0,
-      "pivot_width": 0.1782,
+      "pivot_width": 0.1779,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [
         0.0878
       ],
-      "avg_turnover_50": 99675660.0,
-      "avg_vol": 2287093.0,
+      "avg_turnover_50": 102314679.0,
+      "avg_vol": 2335947.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
-      "trust_streak": 1,
+      "trust_streak": 0,
       "margin_overheat": false,
       "eps_yoy": 0.5664,
       "roe": 0.1464,
       "rev_3m_yoy": 0.4196,
       "fundamental_ok": false,
-      "group_rank": 3,
+      "group_rank": 4,
       "group_real": true,
       "group_top": true,
       "ready_tier": 1
     },
     {
-      "stock_id": "6416",
-      "name": "瑞祺電通",
-      "industry": "電子工業",
-      "close": 121.0,
-      "rs_rating": 94,
-      "dist_52w_high": -0.1418,
-      "rs_line_new_high": false,
-      "grade": "",
-      "is_vcp": false,
-      "pivot_high": 141.0,
-      "stop": 112.5,
-      "risk_pct": 0.2021,
-      "reward_risk": 0.0,
-      "pivot_width": 0.2695,
-      "seq_clean": false,
-      "vol_contraction": false,
-      "breakout_status": "待突破",
-      "contractions": [
-        0.2021
-      ],
-      "avg_turnover_50": 153319130.0,
-      "avg_vol": 1273489.0,
-      "trend_price_ok": true,
-      "inst_net_buy": false,
-      "trust_streak": 0,
-      "margin_overheat": false,
-      "eps_yoy": 1.0667,
-      "roe": 0.1084,
-      "rev_3m_yoy": 0.7681,
-      "fundamental_ok": false,
-      "group_rank": 29,
-      "group_real": true,
-      "group_top": false,
-      "ready_tier": 3
-    },
-    {
       "stock_id": "3029",
       "name": "零壹",
-      "industry": "資訊服務業",
-      "close": 145.0,
-      "rs_rating": 93,
-      "dist_52w_high": -0.0823,
+      "industry": "電子工業",
+      "close": 150.0,
+      "rs_rating": 94,
+      "dist_52w_high": -0.0506,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
       "pivot_high": 158.0,
-      "stop": 113.5,
-      "risk_pct": 0.2816,
+      "stop": 123.0,
+      "risk_pct": 0.2215,
       "reward_risk": 0.0,
-      "pivot_width": 0.2816,
+      "pivot_width": 0.2215,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [],
-      "avg_turnover_50": 667148574.0,
-      "avg_vol": 5018419.0,
+      "avg_turnover_50": 694610325.0,
+      "avg_vol": 5196255.0,
       "trend_price_ok": true,
       "inst_net_buy": false,
-      "trust_streak": 3,
+      "trust_streak": 0,
       "margin_overheat": false,
       "eps_yoy": 0.2807,
       "roe": 0.2713,
       "rev_3m_yoy": 0.5746,
       "fundamental_ok": false,
-      "group_rank": 2,
+      "group_rank": 29,
       "group_real": true,
-      "group_top": true,
-      "ready_tier": 3
+      "group_top": false,
+      "ready_tier": 2
     },
     {
-      "stock_id": "3564",
-      "name": "其陽",
-      "industry": "通信網路業",
-      "close": 60.1,
-      "rs_rating": 93,
-      "dist_52w_high": -0.2019,
-      "rs_line_new_high": false,
+      "stock_id": "6214",
+      "name": "精誠",
+      "industry": "資訊服務業",
+      "close": 189.0,
+      "rs_rating": 94,
+      "dist_52w_high": -0.0735,
+      "rs_line_new_high": true,
       "grade": "",
       "is_vcp": false,
-      "pivot_high": 60.1,
-      "stop": 42.55,
-      "risk_pct": 0.292,
-      "reward_risk": 0.87,
-      "pivot_width": 0.292,
+      "pivot_high": 201.0,
+      "stop": 173.5,
+      "risk_pct": 0.1368,
+      "reward_risk": 0.11,
+      "pivot_width": 0.1368,
       "seq_clean": false,
-      "vol_contraction": false,
-      "breakout_status": "已延伸",
+      "vol_contraction": true,
+      "breakout_status": "待突破",
       "contractions": [
-        0.3712,
-        0.3478,
-        0.1722
+        0.2157,
+        0.1318,
+        0.1818
       ],
-      "avg_turnover_50": 89578771.0,
-      "avg_vol": 1497433.0,
+      "avg_turnover_50": 245675744.0,
+      "avg_vol": 1298209.0,
       "trend_price_ok": true,
-      "inst_net_buy": false,
+      "inst_net_buy": true,
       "trust_streak": 0,
       "margin_overheat": false,
-      "eps_yoy": 0.2,
-      "roe": 0.0156,
-      "rev_3m_yoy": 0.5959,
+      "eps_yoy": 0.5,
+      "roe": 0.1703,
+      "rev_3m_yoy": 0.5231,
       "fundamental_ok": false,
-      "group_rank": 9,
+      "group_rank": 1,
       "group_real": true,
       "group_top": true,
-      "ready_tier": 3
+      "ready_tier": 1
     },
     {
       "stock_id": "1808",
       "name": "潤隆",
       "industry": "建材營造",
-      "close": 40.45,
-      "rs_rating": 92,
-      "dist_52w_high": -0.1273,
+      "close": 40.15,
+      "rs_rating": 93,
+      "dist_52w_high": -0.1338,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
@@ -1023,15 +1057,15 @@
       "stop": 39.1,
       "risk_pct": 0.1564,
       "reward_risk": 0.0,
-      "pivot_width": 0.2341,
+      "pivot_width": 0.178,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [
         0.1564
       ],
-      "avg_turnover_50": 80639732.0,
-      "avg_vol": 2173674.0,
+      "avg_turnover_50": 79657593.0,
+      "avg_vol": 2142842.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
       "trust_streak": 0,
@@ -1040,35 +1074,35 @@
       "roe": 0.3546,
       "rev_3m_yoy": 457.9489,
       "fundamental_ok": false,
-      "group_rank": 8,
+      "group_rank": 10,
       "group_real": true,
       "group_top": true,
-      "ready_tier": 2
+      "ready_tier": 1
     },
     {
       "stock_id": "2480",
       "name": "敦陽科",
       "industry": "電子工業",
-      "close": 183.0,
-      "rs_rating": 91,
-      "dist_52w_high": -0.1408,
+      "close": 188.0,
+      "rs_rating": 92,
+      "dist_52w_high": -0.1174,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
       "pivot_high": 213.0,
-      "stop": 176.0,
-      "risk_pct": 0.1737,
+      "stop": 177.0,
+      "risk_pct": 0.169,
       "reward_risk": 0.0,
-      "pivot_width": 0.1737,
+      "pivot_width": 0.169,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
       "contractions": [],
-      "avg_turnover_50": 160510158.0,
-      "avg_vol": 863616.0,
+      "avg_turnover_50": 164439772.0,
+      "avg_vol": 884127.0,
       "trend_price_ok": true,
       "inst_net_buy": false,
-      "trust_streak": 2,
+      "trust_streak": 0,
       "margin_overheat": false,
       "eps_yoy": 0.1875,
       "roe": 0.2845,
@@ -1080,12 +1114,80 @@
       "ready_tier": 1
     },
     {
+      "stock_id": "2453",
+      "name": "凌群",
+      "industry": "電子工業",
+      "close": 63.6,
+      "rs_rating": 91,
+      "dist_52w_high": -0.0862,
+      "rs_line_new_high": false,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 69.6,
+      "stop": 58.5,
+      "risk_pct": 0.1595,
+      "reward_risk": 0.0,
+      "pivot_width": 0.1595,
+      "seq_clean": false,
+      "vol_contraction": false,
+      "breakout_status": "待突破",
+      "contractions": [],
+      "avg_turnover_50": 131371889.0,
+      "avg_vol": 2157224.0,
+      "trend_price_ok": true,
+      "inst_net_buy": true,
+      "trust_streak": 0,
+      "margin_overheat": false,
+      "eps_yoy": 0.2083,
+      "roe": 0.1469,
+      "rev_3m_yoy": 0.1409,
+      "fundamental_ok": false,
+      "group_rank": 29,
+      "group_real": true,
+      "group_top": false,
+      "ready_tier": 1
+    },
+    {
+      "stock_id": "2618",
+      "name": "長榮航",
+      "industry": "航運業",
+      "close": 44.85,
+      "rs_rating": 91,
+      "dist_52w_high": -0.1021,
+      "rs_line_new_high": false,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 49.5,
+      "stop": 42.4,
+      "risk_pct": 0.1434,
+      "reward_risk": 0.06,
+      "pivot_width": 0.1434,
+      "seq_clean": false,
+      "vol_contraction": false,
+      "breakout_status": "待突破",
+      "contractions": [],
+      "avg_turnover_50": 1380167421.0,
+      "avg_vol": 30388416.0,
+      "trend_price_ok": true,
+      "inst_net_buy": false,
+      "trust_streak": 0,
+      "margin_overheat": false,
+      "eps_yoy": -0.4274,
+      "roe": 0.197,
+      "rev_3m_yoy": 0.2605,
+      "fundamental_ok": false,
+      "group_rank": 6,
+      "group_real": true,
+      "group_top": true,
+      "ready_tier": 1
+    },
+    {
       "stock_id": "2006",
       "name": "東和鋼鐵",
       "industry": "鋼鐵工業",
-      "close": 87.9,
-      "rs_rating": 90,
-      "dist_52w_high": -0.0844,
+      "close": 87.0,
+      "rs_rating": 89,
+      "dist_52w_high": -0.0938,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
@@ -1101,53 +1203,135 @@
         0.1562,
         0.1154
       ],
-      "avg_turnover_50": 144006172.0,
-      "avg_vol": 1654479.0,
+      "avg_turnover_50": 143008769.0,
+      "avg_vol": 1641954.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
-      "trust_streak": 0,
+      "trust_streak": 1,
       "margin_overheat": false,
       "eps_yoy": 0.596,
       "roe": 0.162,
       "rev_3m_yoy": 0.0324,
       "fundamental_ok": false,
-      "group_rank": 3,
+      "group_rank": 4,
       "group_real": true,
       "group_top": true,
       "ready_tier": 1
     },
     {
-      "stock_id": "2453",
-      "name": "凌群",
-      "industry": "電子工業",
-      "close": 60.5,
-      "rs_rating": 89,
-      "dist_52w_high": -0.1307,
+      "stock_id": "2610",
+      "name": "華航",
+      "industry": "航運業",
+      "close": 22.2,
+      "rs_rating": 88,
+      "dist_52w_high": -0.103,
       "rs_line_new_high": false,
       "grade": "",
       "is_vcp": false,
-      "pivot_high": 69.6,
-      "stop": 57.7,
-      "risk_pct": 0.171,
-      "reward_risk": 0.0,
-      "pivot_width": 0.171,
+      "pivot_high": 22.75,
+      "stop": 20.3,
+      "risk_pct": 0.1077,
+      "reward_risk": 0.82,
+      "pivot_width": 0.1077,
       "seq_clean": false,
       "vol_contraction": false,
       "breakout_status": "待突破",
-      "contractions": [],
-      "avg_turnover_50": 126967806.0,
-      "avg_vol": 2087747.0,
+      "contractions": [
+        0.1879,
+        0.0818,
+        0.1313,
+        0.0524,
+        0.0542,
+        0.0333,
+        0.0835,
+        0.116,
+        0.1231
+      ],
+      "avg_turnover_50": 737913950.0,
+      "avg_vol": 33884222.0,
+      "trend_price_ok": true,
+      "inst_net_buy": false,
+      "trust_streak": 1,
+      "margin_overheat": false,
+      "eps_yoy": 0.4694,
+      "roe": 0.1583,
+      "rev_3m_yoy": 0.2694,
+      "fundamental_ok": true,
+      "group_rank": 6,
+      "group_real": true,
+      "group_top": true,
+      "ready_tier": 1
+    },
+    {
+      "stock_id": "4961",
+      "name": "天鈺",
+      "industry": "半導體業",
+      "close": 181.0,
+      "rs_rating": 88,
+      "dist_52w_high": -0.1298,
+      "rs_line_new_high": false,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 188.0,
+      "stop": 168.5,
+      "risk_pct": 0.1037,
+      "reward_risk": 1.03,
+      "pivot_width": 0.1037,
+      "seq_clean": false,
+      "vol_contraction": true,
+      "breakout_status": "待突破",
+      "contractions": [
+        0.2764,
+        0.1601,
+        0.1587
+      ],
+      "avg_turnover_50": 208561240.0,
+      "avg_vol": 1155952.0,
       "trend_price_ok": true,
       "inst_net_buy": true,
       "trust_streak": 0,
       "margin_overheat": false,
-      "eps_yoy": 0.2083,
-      "roe": 0.1469,
-      "rev_3m_yoy": 0.1409,
+      "eps_yoy": 0.2252,
+      "roe": 0.0864,
+      "rev_3m_yoy": 0.1817,
       "fundamental_ok": false,
-      "group_rank": 29,
+      "group_rank": 35,
       "group_real": true,
       "group_top": false,
+      "ready_tier": 1
+    },
+    {
+      "stock_id": "2597",
+      "name": "潤弘",
+      "industry": "建材營造",
+      "close": 195.0,
+      "rs_rating": 87,
+      "dist_52w_high": -0.0647,
+      "rs_line_new_high": false,
+      "grade": "",
+      "is_vcp": false,
+      "pivot_high": 208.5,
+      "stop": 185.0,
+      "risk_pct": 0.1127,
+      "reward_risk": 0.0,
+      "pivot_width": 0.1127,
+      "seq_clean": false,
+      "vol_contraction": false,
+      "breakout_status": "待突破",
+      "contractions": [],
+      "avg_turnover_50": 102590306.0,
+      "avg_vol": 557294.0,
+      "trend_price_ok": true,
+      "inst_net_buy": true,
+      "trust_streak": 1,
+      "margin_overheat": false,
+      "eps_yoy": 0.0519,
+      "roe": 0.4481,
+      "rev_3m_yoy": 0.2054,
+      "fundamental_ok": false,
+      "group_rank": 10,
+      "group_real": true,
+      "group_top": true,
       "ready_tier": 1
     }
   ],
@@ -1155,71 +1339,23 @@
   "groups": {
     "industries": [
       {
-        "name": "塑膠工業",
-        "members": 11,
-        "median_rs": 81.0,
-        "breadth": 0.455,
-        "vcp_count": 5,
-        "real_group": true,
-        "mom": {
-          "21": -0.0458,
-          "63": -0.0558,
-          "126": 0.0829
-        },
-        "rs_vs_mkt": {
-          "21": 0.0985,
-          "63": 0.1604,
-          "126": 0.2471
-        },
-        "score": 90.47,
-        "top_members": [
-          {
-            "stock_id": "1303",
-            "name": "南亞",
-            "rs": 98
-          },
-          {
-            "stock_id": "1326",
-            "name": "台化",
-            "rs": 90
-          },
-          {
-            "stock_id": "1323",
-            "name": "永裕",
-            "rs": 88
-          },
-          {
-            "stock_id": "1301",
-            "name": "台塑",
-            "rs": 87
-          },
-          {
-            "stock_id": "1341",
-            "name": "富林-KY",
-            "rs": 82
-          }
-        ],
-        "rank": 1,
-        "top": true
-      },
-      {
         "name": "資訊服務業",
-        "members": 35,
-        "median_rs": 74.0,
-        "breadth": 0.429,
-        "vcp_count": 17,
+        "members": 39,
+        "median_rs": 81.0,
+        "breadth": 0.513,
+        "vcp_count": 23,
         "real_group": true,
         "mom": {
-          "21": -0.0185,
-          "63": 0.0167,
-          "126": -0.0315
+          "21": -0.0225,
+          "63": 0.0655,
+          "126": -0.0084
         },
         "rs_vs_mkt": {
-          "21": 0.1259,
-          "63": 0.2329,
-          "126": 0.1327
+          "21": 0.1284,
+          "63": 0.2784,
+          "126": 0.1222
         },
-        "score": 84.58,
+        "score": 92.55,
         "top_members": [
           {
             "stock_id": "6590",
@@ -1237,47 +1373,138 @@
             "rs": 98
           },
           {
+            "stock_id": "8272",
+            "name": "全景軟體",
+            "rs": 98
+          },
+          {
             "stock_id": "6221",
             "name": "晉泰",
             "rs": 97
+          }
+        ],
+        "rank": 1,
+        "top": true
+      },
+      {
+        "name": "塑膠工業",
+        "members": 11,
+        "median_rs": 82.0,
+        "breadth": 0.455,
+        "vcp_count": 5,
+        "real_group": true,
+        "mom": {
+          "21": -0.0745,
+          "63": -0.1061,
+          "126": 0.0385
+        },
+        "rs_vs_mkt": {
+          "21": 0.0764,
+          "63": 0.1069,
+          "126": 0.1692
+        },
+        "score": 90.36,
+        "top_members": [
+          {
+            "stock_id": "1303",
+            "name": "南亞",
+            "rs": 98
           },
           {
-            "stock_id": "8272",
-            "name": "全景軟體",
-            "rs": 97
+            "stock_id": "1326",
+            "name": "台化",
+            "rs": 89
+          },
+          {
+            "stock_id": "1323",
+            "name": "永裕",
+            "rs": 88
+          },
+          {
+            "stock_id": "1301",
+            "name": "台塑",
+            "rs": 87
+          },
+          {
+            "stock_id": "1341",
+            "name": "富林-KY",
+            "rs": 84
           }
         ],
         "rank": 2,
         "top": true
       },
       {
-        "name": "鋼鐵工業",
-        "members": 30,
-        "median_rs": 73.0,
-        "breadth": 0.4,
-        "vcp_count": 19,
+        "name": "貿易百貨",
+        "members": 9,
+        "median_rs": 76.0,
+        "breadth": 0.333,
+        "vcp_count": 6,
         "real_group": true,
         "mom": {
-          "21": -0.0349,
-          "63": -0.0236,
-          "126": -0.0041
+          "21": -0.051,
+          "63": -0.0598,
+          "126": -0.0112
         },
         "rs_vs_mkt": {
-          "21": 0.1095,
-          "63": 0.1926,
-          "126": 0.1601
+          "21": 0.0999,
+          "63": 0.1532,
+          "126": 0.1194
         },
-        "score": 82.48,
+        "score": 84.33,
+        "top_members": [
+          {
+            "stock_id": "4807",
+            "name": "日成-KY",
+            "rs": 91
+          },
+          {
+            "stock_id": "2939",
+            "name": "永邑-KY",
+            "rs": 89
+          },
+          {
+            "stock_id": "2908",
+            "name": "特力",
+            "rs": 82
+          },
+          {
+            "stock_id": "2901",
+            "name": "欣欣",
+            "rs": 76
+          },
+          {
+            "stock_id": "2910",
+            "name": "統領",
+            "rs": 76
+          }
+        ],
+        "rank": 3,
+        "top": true
+      },
+      {
+        "name": "鋼鐵工業",
+        "members": 29,
+        "median_rs": 71.0,
+        "breadth": 0.414,
+        "vcp_count": 18,
+        "real_group": true,
+        "mom": {
+          "21": -0.0253,
+          "63": -0.0236,
+          "126": 0.0
+        },
+        "rs_vs_mkt": {
+          "21": 0.1256,
+          "63": 0.1894,
+          "126": 0.1306
+        },
+        "score": 81.42,
         "top_members": [
           {
             "stock_id": "2033",
             "name": "佳大",
             "rs": 99
-          },
-          {
-            "stock_id": "5013",
-            "name": "強新",
-            "rs": 96
           },
           {
             "stock_id": "8415",
@@ -1290,90 +1517,47 @@
             "rs": 94
           },
           {
-            "stock_id": "2006",
-            "name": "東和鋼鐵",
-            "rs": 90
-          }
-        ],
-        "rank": 3,
-        "top": true
-      },
-      {
-        "name": "農業科技業",
-        "members": 2,
-        "median_rs": 70.5,
-        "breadth": 0.5,
-        "vcp_count": 2,
-        "real_group": false,
-        "mom": {
-          "21": -0.0361,
-          "63": -0.0244,
-          "126": 0.0086
-        },
-        "rs_vs_mkt": {
-          "21": 0.1083,
-          "63": 0.1918,
-          "126": 0.1728
-        },
-        "score": 80.91,
-        "top_members": [
-          {
-            "stock_id": "6508",
-            "name": "惠光",
-            "rs": 78
+            "stock_id": "5013",
+            "name": "強新",
+            "rs": 94
           },
           {
-            "stock_id": "1240",
-            "name": "茂生農經",
-            "rs": 63
+            "stock_id": "2006",
+            "name": "東和鋼鐵",
+            "rs": 89
           }
         ],
         "rank": 4,
         "top": true
       },
       {
-        "name": "貿易百貨",
-        "members": 9,
-        "median_rs": 73.0,
-        "breadth": 0.222,
-        "vcp_count": 6,
-        "real_group": true,
+        "name": "農業科技業",
+        "members": 2,
+        "median_rs": 71.0,
+        "breadth": 0.5,
+        "vcp_count": 2,
+        "real_group": false,
         "mom": {
-          "21": -0.0769,
-          "63": -0.0622,
-          "126": -0.009
+          "21": -0.0465,
+          "63": -0.0148,
+          "126": 0.0093
         },
         "rs_vs_mkt": {
-          "21": 0.0675,
-          "63": 0.154,
-          "126": 0.1552
+          "21": 0.1044,
+          "63": 0.1982,
+          "126": 0.1399
         },
-        "score": 78.59,
+        "score": 81.22,
         "top_members": [
           {
-            "stock_id": "4807",
-            "name": "日成-KY",
-            "rs": 91
+            "stock_id": "6508",
+            "name": "惠光",
+            "rs": 83
           },
           {
-            "stock_id": "2939",
-            "name": "永邑-KY",
-            "rs": 80
-          },
-          {
-            "stock_id": "2908",
-            "name": "特力",
-            "rs": 79
-          },
-          {
-            "stock_id": "2901",
-            "name": "欣欣",
-            "rs": 77
-          },
-          {
-            "stock_id": "2910",
-            "name": "統領",
-            "rs": 73
+            "stock_id": "1240",
+            "name": "茂生農經",
+            "rs": 59
           }
         ],
         "rank": 5,
@@ -1382,46 +1566,46 @@
       {
         "name": "航運業",
         "members": 25,
-        "median_rs": 67.0,
+        "median_rs": 71.0,
         "breadth": 0.36,
-        "vcp_count": 16,
+        "vcp_count": 17,
         "real_group": true,
         "mom": {
-          "21": -0.0515,
-          "63": -0.0739,
-          "126": -0.0275
+          "21": -0.0554,
+          "63": -0.065,
+          "126": -0.0262
         },
         "rs_vs_mkt": {
-          "21": 0.0928,
-          "63": 0.1423,
-          "126": 0.1367
+          "21": 0.0955,
+          "63": 0.1479,
+          "126": 0.1044
         },
-        "score": 75.24,
+        "score": 79.37,
         "top_members": [
+          {
+            "stock_id": "2618",
+            "name": "長榮航",
+            "rs": 91
+          },
           {
             "stock_id": "2603",
             "name": "長榮",
             "rs": 90
           },
           {
-            "stock_id": "2618",
-            "name": "長榮航",
-            "rs": 89
+            "stock_id": "2610",
+            "name": "華航",
+            "rs": 88
           },
           {
             "stock_id": "2637",
             "name": "慧洋-KY",
-            "rs": 87
+            "rs": 88
           },
           {
             "stock_id": "2615",
             "name": "萬海",
-            "rs": 83
-          },
-          {
-            "stock_id": "2610",
-            "name": "華航",
-            "rs": 82
+            "rs": 86
           }
         ],
         "rank": 6,
@@ -1430,84 +1614,84 @@
       {
         "name": "玻璃陶瓷",
         "members": 3,
-        "median_rs": 77.0,
+        "median_rs": 79.0,
         "breadth": 0.333,
         "vcp_count": 1,
         "real_group": false,
         "mom": {
-          "21": -0.2668,
-          "63": -0.005,
-          "126": -0.0492
+          "21": -0.3208,
+          "63": -0.0399,
+          "126": -0.0383
         },
         "rs_vs_mkt": {
-          "21": -0.1225,
-          "63": 0.2112,
-          "126": 0.115
+          "21": -0.1699,
+          "63": 0.1731,
+          "126": 0.0924
         },
-        "score": 74.21,
+        "score": 73.84,
         "top_members": [
           {
             "stock_id": "1802",
             "name": "台玻",
-            "rs": 91
+            "rs": 89
           },
           {
             "stock_id": "1817",
             "name": "凱撒衛",
-            "rs": 77
+            "rs": 79
           },
           {
             "stock_id": "1809",
             "name": "中釉",
-            "rs": 75
+            "rs": 68
           }
         ],
         "rank": 7,
         "top": true
       },
       {
-        "name": "建材營造",
-        "members": 47,
-        "median_rs": 63.0,
-        "breadth": 0.191,
-        "vcp_count": 19,
+        "name": "油電燃氣業",
+        "members": 10,
+        "median_rs": 63.5,
+        "breadth": 0.2,
+        "vcp_count": 4,
         "real_group": true,
         "mom": {
-          "21": -0.023,
-          "63": -0.0664,
-          "126": -0.0717
+          "21": -0.0275,
+          "63": -0.0522,
+          "126": -0.0407
         },
         "rs_vs_mkt": {
-          "21": 0.1214,
-          "63": 0.1498,
-          "126": 0.0925
+          "21": 0.1234,
+          "63": 0.1608,
+          "126": 0.09
         },
-        "score": 70.98,
+        "score": 71.67,
         "top_members": [
           {
-            "stock_id": "1808",
-            "name": "潤隆",
-            "rs": 92
-          },
-          {
-            "stock_id": "2923",
-            "name": "鼎固-KY",
-            "rs": 90
-          },
-          {
-            "stock_id": "2597",
-            "name": "潤弘",
+            "stock_id": "6505",
+            "name": "台塑化",
             "rs": 89
           },
           {
-            "stock_id": "2535",
-            "name": "達欣工",
-            "rs": 85
+            "stock_id": "9926",
+            "name": "新海",
+            "rs": 72
           },
           {
-            "stock_id": "5523",
-            "name": "豐謙",
-            "rs": 83
+            "stock_id": "9931",
+            "name": "欣高",
+            "rs": 72
+          },
+          {
+            "stock_id": "9908",
+            "name": "大台北",
+            "rs": 69
+          },
+          {
+            "stock_id": "9937",
+            "name": "全國",
+            "rs": 65
           }
         ],
         "rank": 8,
@@ -1515,37 +1699,37 @@
       },
       {
         "name": "通信網路業",
-        "members": 43,
-        "median_rs": 66.0,
-        "breadth": 0.14,
-        "vcp_count": 9,
+        "members": 39,
+        "median_rs": 67.0,
+        "breadth": 0.154,
+        "vcp_count": 8,
         "real_group": true,
         "mom": {
-          "21": -0.0809,
-          "63": -0.1288,
-          "126": -0.2429
+          "21": -0.1303,
+          "63": -0.1868,
+          "126": -0.2312
         },
         "rs_vs_mkt": {
-          "21": 0.0634,
-          "63": 0.0874,
-          "126": -0.0787
+          "21": 0.0206,
+          "63": 0.0262,
+          "126": -0.1005
         },
-        "score": 70.57,
+        "score": 69.57,
         "top_members": [
-          {
-            "stock_id": "7717",
-            "name": "萊德光電-KY",
-            "rs": 97
-          },
           {
             "stock_id": "6245",
             "name": "立端",
+            "rs": 97
+          },
+          {
+            "stock_id": "7717",
+            "name": "萊德光電-KY",
             "rs": 96
           },
           {
-            "stock_id": "3234",
-            "name": "光環",
-            "rs": 94
+            "stock_id": "3564",
+            "name": "其陽",
+            "rs": 95
           },
           {
             "stock_id": "3491",
@@ -1553,8 +1737,8 @@
             "rs": 94
           },
           {
-            "stock_id": "3564",
-            "name": "其陽",
+            "stock_id": "3234",
+            "name": "光環",
             "rs": 93
           }
         ],
@@ -1562,167 +1746,114 @@
         "top": true
       },
       {
-        "name": "油電燃氣業",
-        "members": 10,
-        "median_rs": 59.5,
-        "breadth": 0.2,
-        "vcp_count": 4,
+        "name": "建材營造",
+        "members": 45,
+        "median_rs": 60.0,
+        "breadth": 0.178,
+        "vcp_count": 19,
         "real_group": true,
         "mom": {
-          "21": -0.0199,
-          "63": -0.0397,
-          "126": -0.0488
+          "21": -0.0281,
+          "63": -0.0804,
+          "126": -0.0792
         },
         "rs_vs_mkt": {
-          "21": 0.1245,
-          "63": 0.1765,
-          "126": 0.1154
+          "21": 0.1228,
+          "63": 0.1325,
+          "126": 0.0514
         },
-        "score": 67.72,
+        "score": 67.92,
         "top_members": [
           {
-            "stock_id": "6505",
-            "name": "台塑化",
-            "rs": 91
+            "stock_id": "1808",
+            "name": "潤隆",
+            "rs": 93
           },
           {
-            "stock_id": "9931",
-            "name": "欣高",
-            "rs": 68
+            "stock_id": "2923",
+            "name": "鼎固-KY",
+            "rs": 93
           },
           {
-            "stock_id": "9926",
-            "name": "新海",
-            "rs": 66
+            "stock_id": "5523",
+            "name": "豐謙",
+            "rs": 88
           },
           {
-            "stock_id": "9908",
-            "name": "大台北",
-            "rs": 64
+            "stock_id": "2597",
+            "name": "潤弘",
+            "rs": 87
           },
           {
-            "stock_id": "9937",
-            "name": "全國",
-            "rs": 61
+            "stock_id": "3489",
+            "name": "森寶",
+            "rs": 85
           }
         ],
         "rank": 10,
         "top": true
       },
       {
-        "name": "居家生活",
-        "members": 9,
-        "median_rs": 57.0,
-        "breadth": 0.222,
-        "vcp_count": 5,
-        "real_group": true,
+        "name": "創新板股票",
+        "members": 4,
+        "median_rs": 64.0,
+        "breadth": 0.0,
+        "vcp_count": 1,
+        "real_group": false,
         "mom": {
-          "21": 0.0256,
-          "63": -0.0455,
-          "126": -0.0916
+          "21": -0.0801,
+          "63": -0.2312,
+          "126": -0.1301
         },
         "rs_vs_mkt": {
-          "21": 0.17,
-          "63": 0.1707,
-          "126": 0.0726
+          "21": 0.0708,
+          "63": -0.0182,
+          "126": 0.0005
         },
-        "score": 67.72,
+        "score": 67.54,
         "top_members": [
           {
-            "stock_id": "9935",
-            "name": "慶豐富",
-            "rs": 82
+            "stock_id": "7610",
+            "name": "聯友金屬-創",
+            "rs": 98
           },
           {
-            "stock_id": "8464",
-            "name": "億豐",
-            "rs": 75
+            "stock_id": "2432",
+            "name": "倚天酷碁-創",
+            "rs": 77
           },
           {
-            "stock_id": "9911",
-            "name": "櫻花",
-            "rs": 62
+            "stock_id": "6534",
+            "name": "正瀚-創",
+            "rs": 51
           },
           {
-            "stock_id": "8482",
-            "name": "商億-KY",
-            "rs": 61
-          },
-          {
-            "stock_id": "6754",
-            "name": "匯僑設計",
-            "rs": 57
+            "stock_id": "4590",
+            "name": "富田-創",
+            "rs": 33
           }
         ],
         "rank": 11,
         "top": false
       },
       {
-        "name": "橡膠工業",
-        "members": 6,
-        "median_rs": 59.0,
-        "breadth": 0.167,
-        "vcp_count": 3,
-        "real_group": true,
-        "mom": {
-          "21": -0.0628,
-          "63": -0.1014,
-          "126": -0.1393
-        },
-        "rs_vs_mkt": {
-          "21": 0.0816,
-          "63": 0.1148,
-          "126": 0.0249
-        },
-        "score": 64.75,
-        "top_members": [
-          {
-            "stock_id": "2107",
-            "name": "厚生",
-            "rs": 82
-          },
-          {
-            "stock_id": "2114",
-            "name": "鑫永銓",
-            "rs": 69
-          },
-          {
-            "stock_id": "2105",
-            "name": "正新",
-            "rs": 61
-          },
-          {
-            "stock_id": "2108",
-            "name": "南帝",
-            "rs": 57
-          },
-          {
-            "stock_id": "6582",
-            "name": "申豐",
-            "rs": 46
-          }
-        ],
-        "rank": 12,
-        "top": false
-      },
-      {
         "name": "化學工業",
         "members": 11,
-        "median_rs": 64.0,
+        "median_rs": 68.0,
         "breadth": 0.091,
         "vcp_count": 2,
         "real_group": false,
         "mom": {
-          "21": -0.1563,
-          "63": -0.2155,
-          "126": -0.3292
+          "21": -0.1895,
+          "63": -0.2077,
+          "126": -0.2965
         },
         "rs_vs_mkt": {
-          "21": -0.012,
-          "63": 0.0007,
-          "126": -0.165
+          "21": -0.0386,
+          "63": 0.0053,
+          "126": -0.1658
         },
-        "score": 64.31,
+        "score": 66.98,
         "top_members": [
           {
             "stock_id": "4707",
@@ -1737,113 +1868,161 @@
           {
             "stock_id": "4741",
             "name": "泓瀚",
-            "rs": 87
+            "rs": 81
           },
           {
             "stock_id": "4767",
             "name": "誠泰科技",
-            "rs": 74
+            "rs": 75
           },
           {
             "stock_id": "6509",
             "name": "聚和",
+            "rs": 72
+          }
+        ],
+        "rank": 12,
+        "top": false
+      },
+      {
+        "name": "橡膠工業",
+        "members": 6,
+        "median_rs": 60.5,
+        "breadth": 0.167,
+        "vcp_count": 3,
+        "real_group": true,
+        "mom": {
+          "21": -0.0708,
+          "63": -0.0947,
+          "126": -0.136
+        },
+        "rs_vs_mkt": {
+          "21": 0.0801,
+          "63": 0.1183,
+          "126": -0.0053
+        },
+        "score": 66.17,
+        "top_members": [
+          {
+            "stock_id": "2107",
+            "name": "厚生",
+            "rs": 84
+          },
+          {
+            "stock_id": "2114",
+            "name": "鑫永銓",
             "rs": 71
+          },
+          {
+            "stock_id": "2105",
+            "name": "正新",
+            "rs": 66
+          },
+          {
+            "stock_id": "2108",
+            "name": "南帝",
+            "rs": 55
+          },
+          {
+            "stock_id": "6582",
+            "name": "申豐",
+            "rs": 48
           }
         ],
         "rank": 13,
         "top": false
       },
       {
-        "name": "紡織纖維",
-        "members": 15,
+        "name": "居家生活",
+        "members": 9,
         "median_rs": 57.0,
-        "breadth": 0.2,
-        "vcp_count": 7,
+        "breadth": 0.111,
+        "vcp_count": 5,
         "real_group": true,
         "mom": {
-          "21": -0.0386,
-          "63": -0.0508,
-          "126": -0.1256
+          "21": -0.0025,
+          "63": -0.0451,
+          "126": -0.0812
         },
         "rs_vs_mkt": {
-          "21": 0.1057,
-          "63": 0.1654,
-          "126": 0.0386
+          "21": 0.1484,
+          "63": 0.1679,
+          "126": 0.0494
         },
-        "score": 64.29,
+        "score": 65.53,
         "top_members": [
           {
-            "stock_id": "1476",
-            "name": "儒鴻",
-            "rs": 89
+            "stock_id": "9935",
+            "name": "慶豐富",
+            "rs": 81
           },
           {
-            "stock_id": "1477",
-            "name": "聚陽",
-            "rs": 88
+            "stock_id": "8464",
+            "name": "億豐",
+            "rs": 65
           },
           {
-            "stock_id": "1409",
-            "name": "新纖",
-            "rs": 83
+            "stock_id": "9911",
+            "name": "櫻花",
+            "rs": 63
           },
           {
-            "stock_id": "1470",
-            "name": "大統新創",
-            "rs": 78
+            "stock_id": "8482",
+            "name": "商億-KY",
+            "rs": 58
           },
           {
-            "stock_id": "4439",
-            "name": "冠星-KY",
-            "rs": 70
+            "stock_id": "6754",
+            "name": "匯僑設計",
+            "rs": 57
           }
         ],
         "rank": 14,
         "top": false
       },
       {
-        "name": "觀光餐旅",
-        "members": 31,
-        "median_rs": 53.0,
-        "breadth": 0.065,
-        "vcp_count": 12,
+        "name": "數位雲端",
+        "members": 11,
+        "median_rs": 61.0,
+        "breadth": 0.273,
+        "vcp_count": 3,
         "real_group": true,
         "mom": {
-          "21": -0.0413,
-          "63": -0.1059,
-          "126": -0.1055
+          "21": -0.1157,
+          "63": -0.1333,
+          "126": -0.2872
         },
         "rs_vs_mkt": {
-          "21": 0.1031,
-          "63": 0.1103,
-          "126": 0.0587
+          "21": 0.0352,
+          "63": 0.0796,
+          "126": -0.1566
         },
-        "score": 58.8,
+        "score": 65.49,
         "top_members": [
           {
-            "stock_id": "1259",
-            "name": "安心",
+            "stock_id": "7765",
+            "name": "中華資安",
+            "rs": 98
+          },
+          {
+            "stock_id": "6614",
+            "name": "資拓宏宇",
+            "rs": 96
+          },
+          {
+            "stock_id": "6902",
+            "name": "GOGOLOOK",
             "rs": 90
           },
           {
-            "stock_id": "4419",
-            "name": "皇家美食",
-            "rs": 81
-          },
-          {
-            "stock_id": "1268",
-            "name": "漢來美食",
-            "rs": 75
-          },
-          {
-            "stock_id": "2727",
-            "name": "王品",
+            "stock_id": "3130",
+            "name": "一零四",
             "rs": 71
           },
           {
-            "stock_id": "7708",
-            "name": "全家餐飲",
-            "rs": 70
+            "stock_id": "7721",
+            "name": "微程式",
+            "rs": 65
           }
         ],
         "rank": 15,
@@ -1852,187 +2031,187 @@
     ],
     "themes": [
       {
-        "name": "數位身分",
-        "members": 4,
-        "median_rs": 92.0,
-        "breadth": 1.0,
+        "name": "監理法遵",
+        "members": 5,
+        "median_rs": 96.0,
+        "breadth": 0.8,
         "vcp_count": 4,
         "real_group": true,
         "mom": {
-          "21": 0.1788,
-          "63": 0.2058,
-          "126": 0.2737
+          "21": 0.1758,
+          "63": 0.6923,
+          "126": 0.5388
         },
         "rs_vs_mkt": {
-          "21": 0.3232,
-          "63": 0.422,
-          "126": 0.4379
+          "21": 0.3267,
+          "63": 0.9053,
+          "126": 0.6695
         },
-        "score": 114.0,
+        "score": 116.0,
         "top_members": [
+          {
+            "stock_id": "2471",
+            "name": "資通",
+            "rs": 97
+          },
           {
             "stock_id": "6865",
             "name": "偉康科技",
+            "rs": 97
+          },
+          {
+            "stock_id": "6614",
+            "name": "資拓宏宇",
             "rs": 96
-          },
-          {
-            "stock_id": "7714",
-            "name": "創泓科技",
-            "rs": 93
-          },
-          {
-            "stock_id": "2480",
-            "name": "敦陽科",
-            "rs": 91
           },
           {
             "stock_id": "2453",
             "name": "凌群",
-            "rs": 89
+            "rs": 91
+          },
+          {
+            "stock_id": "6910",
+            "name": "德鴻",
+            "rs": 24
           }
         ],
         "rank": 1,
         "top": true
       },
       {
-        "name": "監理法遵",
-        "members": 5,
-        "median_rs": 94.0,
-        "breadth": 0.8,
+        "name": "數位身分",
+        "members": 4,
+        "median_rs": 93.5,
+        "breadth": 1.0,
         "vcp_count": 4,
         "real_group": true,
         "mom": {
-          "21": 0.1747,
-          "63": 0.5385,
-          "126": 0.401
+          "21": 0.1876,
+          "63": 0.2783,
+          "126": 0.4015
         },
         "rs_vs_mkt": {
-          "21": 0.319,
-          "63": 0.7547,
-          "126": 0.5652
+          "21": 0.3385,
+          "63": 0.4913,
+          "126": 0.5321
         },
-        "score": 114.0,
+        "score": 115.5,
         "top_members": [
-          {
-            "stock_id": "2471",
-            "name": "資通",
-            "rs": 96
-          },
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           },
           {
-            "stock_id": "6614",
-            "name": "資拓宏宇",
-            "rs": 94
+            "stock_id": "7714",
+            "name": "創泓科技",
+            "rs": 95
+          },
+          {
+            "stock_id": "2480",
+            "name": "敦陽科",
+            "rs": 92
           },
           {
             "stock_id": "2453",
             "name": "凌群",
-            "rs": 89
-          },
-          {
-            "stock_id": "6910",
-            "name": "德鴻",
-            "rs": 22
+            "rs": 91
           }
         ],
         "rank": 2,
         "top": true
       },
       {
-        "name": "資安營運管理服務",
-        "members": 10,
-        "median_rs": 92.5,
-        "breadth": 0.8,
-        "vcp_count": 7,
+        "name": "資安防護能力分析與鑑識服務",
+        "members": 13,
+        "median_rs": 94.0,
+        "breadth": 0.923,
+        "vcp_count": 10,
         "real_group": true,
         "mom": {
-          "21": 0.2088,
-          "63": 0.2676,
-          "126": 0.3192
+          "21": 0.2872,
+          "63": 0.3312,
+          "126": 0.3833
         },
         "rs_vs_mkt": {
-          "21": 0.3532,
-          "63": 0.4838,
-          "126": 0.4834
+          "21": 0.4381,
+          "63": 0.5442,
+          "126": 0.514
         },
-        "score": 112.5,
+        "score": 115.23,
         "top_members": [
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           },
           {
-            "stock_id": "3029",
-            "name": "零壹",
-            "rs": 93
+            "stock_id": "6614",
+            "name": "資拓宏宇",
+            "rs": 96
           },
           {
             "stock_id": "7714",
             "name": "創泓科技",
-            "rs": 93
+            "rs": 95
           }
         ],
         "rank": 3,
         "top": true
       },
       {
-        "name": "資安防護能力分析與鑑識服務",
-        "members": 13,
-        "median_rs": 92.0,
-        "breadth": 0.846,
-        "vcp_count": 9,
+        "name": "資安營運管理服務",
+        "members": 10,
+        "median_rs": 94.0,
+        "breadth": 0.9,
+        "vcp_count": 7,
         "real_group": true,
         "mom": {
-          "21": 0.287,
-          "63": 0.2347,
-          "126": 0.264
+          "21": 0.265,
+          "63": 0.3413,
+          "126": 0.406
         },
         "rs_vs_mkt": {
-          "21": 0.4314,
-          "63": 0.4509,
-          "126": 0.4283
+          "21": 0.4159,
+          "63": 0.5543,
+          "126": 0.5366
         },
-        "score": 112.46,
+        "score": 115.0,
         "top_members": [
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           },
           {
-            "stock_id": "6614",
-            "name": "資拓宏宇",
-            "rs": 94
+            "stock_id": "7714",
+            "name": "創泓科技",
+            "rs": 95
           },
           {
             "stock_id": "3029",
             "name": "零壹",
-            "rs": 93
+            "rs": 94
           }
         ],
         "rank": 4,
@@ -2041,21 +2220,21 @@
       {
         "name": "資料安全",
         "members": 18,
-        "median_rs": 91.5,
-        "breadth": 0.833,
-        "vcp_count": 13,
+        "median_rs": 93.0,
+        "breadth": 0.889,
+        "vcp_count": 14,
         "real_group": true,
         "mom": {
-          "21": 0.1449,
-          "63": 0.2214,
-          "126": 0.2075
+          "21": 0.1858,
+          "63": 0.317,
+          "126": 0.3148
         },
         "rs_vs_mkt": {
-          "21": 0.2893,
-          "63": 0.4376,
-          "126": 0.3717
+          "21": 0.3367,
+          "63": 0.53,
+          "126": 0.4454
         },
-        "score": 111.83,
+        "score": 113.89,
         "top_members": [
           {
             "stock_id": "6590",
@@ -2065,22 +2244,22 @@
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "8272",
             "name": "全景軟體",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "2471",
             "name": "資通",
-            "rs": 96
+            "rs": 97
           }
         ],
         "rank": 5,
@@ -2089,46 +2268,46 @@
       {
         "name": "行動安全",
         "members": 13,
-        "median_rs": 91.0,
-        "breadth": 0.846,
-        "vcp_count": 10,
+        "median_rs": 92.0,
+        "breadth": 0.923,
+        "vcp_count": 11,
         "real_group": true,
         "mom": {
-          "21": 0.2613,
-          "63": 0.208,
-          "126": 0.1509
+          "21": 0.2661,
+          "63": 0.3028,
+          "126": 0.2463
         },
         "rs_vs_mkt": {
-          "21": 0.4057,
-          "63": 0.4242,
-          "126": 0.3152
+          "21": 0.417,
+          "63": 0.5158,
+          "126": 0.3769
         },
-        "score": 111.46,
+        "score": 113.23,
         "top_members": [
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "8272",
             "name": "全景軟體",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           },
           {
-            "stock_id": "3029",
-            "name": "零壹",
-            "rs": 93
+            "stock_id": "7714",
+            "name": "創泓科技",
+            "rs": 95
           }
         ],
         "rank": 6,
@@ -2137,21 +2316,21 @@
       {
         "name": "數據分析",
         "members": 8,
-        "median_rs": 92.0,
+        "median_rs": 93.5,
         "breadth": 0.75,
         "vcp_count": 6,
         "real_group": true,
         "mom": {
-          "21": 0.0927,
-          "63": 0.2058,
-          "126": 0.2737
+          "21": 0.1128,
+          "63": 0.2783,
+          "126": 0.3625
         },
         "rs_vs_mkt": {
-          "21": 0.2371,
-          "63": 0.422,
-          "126": 0.4379
+          "21": 0.2637,
+          "63": 0.4913,
+          "126": 0.4931
         },
-        "score": 111.35,
+        "score": 113.0,
         "top_members": [
           {
             "stock_id": "6870",
@@ -2161,166 +2340,166 @@
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           },
           {
             "stock_id": "6614",
             "name": "資拓宏宇",
-            "rs": 94
+            "rs": 96
           },
           {
             "stock_id": "7714",
             "name": "創泓科技",
-            "rs": 93
+            "rs": 95
           },
           {
             "stock_id": "2480",
             "name": "敦陽科",
-            "rs": 91
+            "rs": 92
           }
         ],
         "rank": 7,
         "top": true
       },
       {
-        "name": "資安顧問服務",
-        "members": 15,
-        "median_rs": 91.0,
-        "breadth": 0.8,
-        "vcp_count": 11,
+        "name": "資安治理",
+        "members": 9,
+        "median_rs": 92.0,
+        "breadth": 0.889,
+        "vcp_count": 7,
         "real_group": true,
         "mom": {
-          "21": 0.1136,
-          "63": 0.208,
-          "126": 0.1509
+          "21": 0.3342,
+          "63": 0.3028,
+          "126": 0.2463
         },
         "rs_vs_mkt": {
-          "21": 0.258,
-          "63": 0.4242,
-          "126": 0.3152
+          "21": 0.4851,
+          "63": 0.5158,
+          "126": 0.3769
         },
-        "score": 111.0,
+        "score": 112.89,
         "top_members": [
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           },
           {
-            "stock_id": "6614",
-            "name": "資拓宏宇",
-            "rs": 94
+            "stock_id": "7714",
+            "name": "創泓科技",
+            "rs": 95
           },
           {
-            "stock_id": "3029",
-            "name": "零壹",
-            "rs": 93
+            "stock_id": "2480",
+            "name": "敦陽科",
+            "rs": 92
           }
         ],
         "rank": 8,
         "top": true
       },
       {
-        "name": "身分認證與訪問管理",
+        "name": "資安顧問服務",
         "members": 15,
-        "median_rs": 91.0,
-        "breadth": 0.8,
+        "median_rs": 92.0,
+        "breadth": 0.867,
         "vcp_count": 11,
         "real_group": true,
         "mom": {
-          "21": 0.2613,
-          "63": 0.208,
-          "126": 0.1509
+          "21": 0.0938,
+          "63": 0.3028,
+          "126": 0.2463
         },
         "rs_vs_mkt": {
-          "21": 0.4057,
-          "63": 0.4242,
-          "126": 0.3152
+          "21": 0.2446,
+          "63": 0.5158,
+          "126": 0.3769
         },
-        "score": 111.0,
+        "score": 112.67,
         "top_members": [
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
-          },
-          {
-            "stock_id": "8272",
-            "name": "全景軟體",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           },
           {
             "stock_id": "6614",
             "name": "資拓宏宇",
-            "rs": 94
+            "rs": 96
+          },
+          {
+            "stock_id": "7714",
+            "name": "創泓科技",
+            "rs": 95
           }
         ],
         "rank": 9,
         "top": true
       },
       {
-        "name": "資安治理",
-        "members": 9,
-        "median_rs": 91.0,
-        "breadth": 0.778,
-        "vcp_count": 7,
+        "name": "身分認證與訪問管理",
+        "members": 15,
+        "median_rs": 92.0,
+        "breadth": 0.867,
+        "vcp_count": 12,
         "real_group": true,
         "mom": {
-          "21": 0.3024,
-          "63": 0.208,
-          "126": 0.1509
+          "21": 0.2661,
+          "63": 0.3028,
+          "126": 0.2463
         },
         "rs_vs_mkt": {
-          "21": 0.4468,
-          "63": 0.4242,
-          "126": 0.3152
+          "21": 0.417,
+          "63": 0.5158,
+          "126": 0.3769
         },
-        "score": 110.78,
+        "score": 112.67,
         "top_members": [
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
+            "rs": 98
+          },
+          {
+            "stock_id": "8272",
+            "name": "全景軟體",
+            "rs": 98
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
+            "rs": 97
+          },
+          {
+            "stock_id": "6614",
+            "name": "資拓宏宇",
             "rs": 96
-          },
-          {
-            "stock_id": "7714",
-            "name": "創泓科技",
-            "rs": 93
-          },
-          {
-            "stock_id": "2480",
-            "name": "敦陽科",
-            "rs": 91
           }
         ],
         "rank": 10,
@@ -2329,46 +2508,46 @@
       {
         "name": "端點安全防護",
         "members": 17,
-        "median_rs": 91.0,
-        "breadth": 0.765,
-        "vcp_count": 11,
+        "median_rs": 92.0,
+        "breadth": 0.824,
+        "vcp_count": 12,
         "real_group": true,
         "mom": {
-          "21": 0.1152,
-          "63": 0.208,
-          "126": 0.1509
+          "21": 0.1758,
+          "63": 0.3028,
+          "126": 0.2463
         },
         "rs_vs_mkt": {
-          "21": 0.2596,
-          "63": 0.4242,
-          "126": 0.3152
+          "21": 0.3267,
+          "63": 0.5158,
+          "126": 0.3769
         },
-        "score": 110.65,
+        "score": 112.24,
         "top_members": [
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "8272",
             "name": "全景軟體",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "2471",
             "name": "資通",
-            "rs": 96
+            "rs": 97
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           }
         ],
         "rank": 11,
@@ -2377,190 +2556,190 @@
       {
         "name": "物聯網安全",
         "members": 14,
-        "median_rs": 89.0,
-        "breadth": 0.786,
+        "median_rs": 91.5,
+        "breadth": 0.857,
         "vcp_count": 11,
         "real_group": true,
         "mom": {
-          "21": 0.1144,
-          "63": 0.1924,
-          "126": 0.1476
+          "21": 0.1477,
+          "63": 0.2559,
+          "126": 0.2298
         },
         "rs_vs_mkt": {
-          "21": 0.2588,
-          "63": 0.4086,
-          "126": 0.3118
+          "21": 0.2986,
+          "63": 0.4689,
+          "126": 0.3604
         },
-        "score": 108.86,
+        "score": 112.07,
         "top_members": [
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "8272",
             "name": "全景軟體",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           },
           {
-            "stock_id": "3029",
-            "name": "零壹",
-            "rs": 93
+            "stock_id": "7714",
+            "name": "創泓科技",
+            "rs": 95
           }
         ],
         "rank": 12,
         "top": true
       },
       {
-        "name": "資料聚合",
-        "members": 5,
+        "name": "安全營運與事件回應",
+        "members": 13,
         "median_rs": 91.0,
-        "breadth": 0.8,
-        "vcp_count": 4,
+        "breadth": 0.846,
+        "vcp_count": 10,
         "real_group": true,
         "mom": {
-          "21": 0.0289,
-          "63": 0.1768,
-          "126": 0.1509
+          "21": 0.1958,
+          "63": 0.209,
+          "126": 0.2133
         },
         "rs_vs_mkt": {
-          "21": 0.1733,
-          "63": 0.3931,
-          "126": 0.3152
+          "21": 0.3467,
+          "63": 0.422,
+          "126": 0.3439
         },
-        "score": 107.66,
+        "score": 111.46,
         "top_members": [
           {
-            "stock_id": "6870",
-            "name": "騰雲",
+            "stock_id": "6690",
+            "name": "安碁資訊",
+            "rs": 98
+          },
+          {
+            "stock_id": "7765",
+            "name": "中華資安",
             "rs": 98
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           },
           {
-            "stock_id": "2480",
-            "name": "敦陽科",
-            "rs": 91
+            "stock_id": "7714",
+            "name": "創泓科技",
+            "rs": 95
           },
           {
-            "stock_id": "2453",
-            "name": "凌群",
-            "rs": 89
-          },
-          {
-            "stock_id": "6741",
-            "name": "91APP*-KY",
-            "rs": 8
+            "stock_id": "3029",
+            "name": "零壹",
+            "rs": 94
           }
         ],
         "rank": 13,
         "top": true
       },
       {
-        "name": "安全營運與事件回應",
-        "members": 13,
-        "median_rs": 86.0,
-        "breadth": 0.769,
-        "vcp_count": 9,
+        "name": "網路安全防護",
+        "members": 19,
+        "median_rs": 91.0,
+        "breadth": 0.842,
+        "vcp_count": 14,
         "real_group": true,
         "mom": {
-          "21": 0.1152,
-          "63": 0.1768,
-          "126": 0.1443
+          "21": 0.1934,
+          "63": 0.209,
+          "126": 0.2133
         },
         "rs_vs_mkt": {
-          "21": 0.2596,
-          "63": 0.3931,
-          "126": 0.3085
+          "21": 0.3443,
+          "63": 0.422,
+          "126": 0.3439
         },
-        "score": 105.69,
+        "score": 111.42,
         "top_members": [
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
+            "rs": 98
+          },
+          {
+            "stock_id": "8272",
+            "name": "全景軟體",
+            "rs": 98
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
+            "rs": 97
+          },
+          {
+            "stock_id": "6614",
+            "name": "資拓宏宇",
             "rs": 96
-          },
-          {
-            "stock_id": "3029",
-            "name": "零壹",
-            "rs": 93
-          },
-          {
-            "stock_id": "7714",
-            "name": "創泓科技",
-            "rs": 93
           }
         ],
         "rank": 14,
         "top": true
       },
       {
-        "name": "網路基礎設施",
-        "members": 21,
-        "median_rs": 86.0,
-        "breadth": 0.762,
-        "vcp_count": 14,
+        "name": "雲端安全",
+        "members": 17,
+        "median_rs": 91.0,
+        "breadth": 0.824,
+        "vcp_count": 13,
         "real_group": true,
         "mom": {
-          "21": 0.1136,
-          "63": 0.096,
-          "126": 0.1227
+          "21": 0.1958,
+          "63": 0.209,
+          "126": 0.2133
         },
         "rs_vs_mkt": {
-          "21": 0.258,
-          "63": 0.3122,
-          "126": 0.287
+          "21": 0.3467,
+          "63": 0.422,
+          "126": 0.3439
         },
-        "score": 105.62,
+        "score": 111.24,
         "top_members": [
           {
             "stock_id": "6690",
             "name": "安碁資訊",
-            "rs": 97
+            "rs": 98
           },
           {
             "stock_id": "7765",
             "name": "中華資安",
-            "rs": 97
+            "rs": 98
+          },
+          {
+            "stock_id": "8272",
+            "name": "全景軟體",
+            "rs": 98
           },
           {
             "stock_id": "6865",
             "name": "偉康科技",
-            "rs": 96
+            "rs": 97
           },
           {
             "stock_id": "6614",
             "name": "資拓宏宇",
-            "rs": 94
-          },
-          {
-            "stock_id": "3029",
-            "name": "零壹",
-            "rs": 93
+            "rs": 96
           }
         ],
         "rank": 15,
@@ -2573,142 +2752,152 @@
       "stock_id": "2330",
       "name": "台積電",
       "industry": "電子工業",
-      "close": 2010.0,
-      "turnover_last": 80230835936.0,
-      "dist_52w_high": -0.2239
+      "close": 2050.0,
+      "turnover_last": 59784247686.0,
+      "dist_52w_high": -0.2085
     },
     {
       "stock_id": "2454",
       "name": "聯發科",
       "industry": "電子工業",
-      "close": 3485.0,
-      "turnover_last": 36263834920.0,
-      "dist_52w_high": -0.3641
+      "close": 3450.0,
+      "turnover_last": 31669483170.0,
+      "dist_52w_high": -0.3704
     },
     {
-      "stock_id": "2308",
-      "name": "台達電",
+      "stock_id": "3443",
+      "name": "創意",
+      "industry": "電子工業",
+      "close": 5985.0,
+      "turnover_last": 18741842255.0,
+      "dist_52w_high": -0.316
+    },
+    {
+      "stock_id": "3105",
+      "name": "穩懋",
+      "industry": "半導體業",
+      "close": 506.0,
+      "turnover_last": 18516994415.0,
+      "dist_52w_high": -0.2057
+    },
+    {
+      "stock_id": "1303",
+      "name": "南亞",
+      "industry": "塑膠工業",
+      "close": 201.5,
+      "turnover_last": 18274091483.0,
+      "dist_52w_high": -0.4251
+    },
+    {
+      "stock_id": "3037",
+      "name": "欣興",
       "industry": "電子零組件業",
-      "close": 955.0,
-      "turnover_last": 16853089000.0,
-      "dist_52w_high": -0.6306
+      "close": 605.0,
+      "turnover_last": 17084824027.0,
+      "dist_52w_high": -0.5739
     },
     {
       "stock_id": "3661",
       "name": "世芯-KY",
       "industry": "電子工業",
-      "close": 3765.0,
-      "turnover_last": 12859053770.0,
-      "dist_52w_high": -0.3324
-    },
-    {
-      "stock_id": "3653",
-      "name": "健策",
-      "industry": "電子零組件業",
-      "close": 4720.0,
-      "turnover_last": 11468044040.0,
-      "dist_52w_high": -0.3656
-    },
-    {
-      "stock_id": "1802",
-      "name": "台玻",
-      "industry": "玻璃陶瓷",
-      "close": 59.9,
-      "turnover_last": 11163212538.0,
-      "dist_52w_high": -0.3307
-    },
-    {
-      "stock_id": "7765",
-      "name": "中華資安",
-      "industry": "數位雲端",
-      "close": 416.0,
-      "turnover_last": 10986908795.0,
-      "dist_52w_high": -0.0957
+      "close": 4040.0,
+      "turnover_last": 15645458075.0,
+      "dist_52w_high": -0.2837
     },
     {
       "stock_id": "2383",
       "name": "台光電",
       "industry": "電子零組件業",
-      "close": 3590.0,
-      "turnover_last": 10311421730.0,
-      "dist_52w_high": -0.4451
+      "close": 3660.0,
+      "turnover_last": 12719815710.0,
+      "dist_52w_high": -0.4343
     },
     {
-      "stock_id": "2408",
-      "name": "南亞科",
-      "industry": "電子工業",
-      "close": 303.0,
-      "turnover_last": 9751443292.0,
-      "dist_52w_high": -0.4675
+      "stock_id": "2308",
+      "name": "台達電",
+      "industry": "電子零組件業",
+      "close": 940.0,
+      "turnover_last": 12582178850.0,
+      "dist_52w_high": -0.6364
     },
     {
-      "stock_id": "3711",
-      "name": "日月光投控",
-      "industry": "電子工業",
-      "close": 490.0,
-      "turnover_last": 9748570625.0,
-      "dist_52w_high": -0.3595
+      "stock_id": "1802",
+      "name": "台玻",
+      "industry": "玻璃陶瓷",
+      "close": 57.8,
+      "turnover_last": 12402928439.0,
+      "dist_52w_high": -0.3542
     }
   ],
   "changes": {
-    "vs": "2026-12-10",
+    "vs": "2026-12-11",
     "LEADERS": {
-      "entered": [],
-      "left": [
-        {
-          "stock_id": "2603",
-          "name": "長榮"
-        }
-      ]
-    },
-    "READY": {
       "entered": [
         {
-          "stock_id": "4174",
-          "name": "浩鼎",
-          "grade": ""
-        },
-        {
-          "stock_id": "3564",
-          "name": "其陽",
-          "grade": ""
+          "stock_id": "3045",
+          "name": "台灣大",
+          "grade": "C"
         }
       ],
-      "left": [
-        {
-          "stock_id": "3105",
-          "name": "穩懋"
-        },
-        {
-          "stock_id": "3714",
-          "name": "富采"
-        },
-        {
-          "stock_id": "3147",
-          "name": "大綜"
-        },
-        {
-          "stock_id": "3044",
-          "name": "健鼎"
-        },
-        {
-          "stock_id": "6811",
-          "name": "宏碁資訊"
-        },
-        {
-          "stock_id": "4961",
-          "name": "天鈺"
-        }
-      ]
-    },
-    "BREAKOUT": {
-      "entered": [],
       "left": [
         {
           "stock_id": "2597",
           "name": "潤弘"
         }
       ]
+    },
+    "READY": {
+      "entered": [
+        {
+          "stock_id": "6590",
+          "name": "普鴻",
+          "grade": ""
+        },
+        {
+          "stock_id": "3147",
+          "name": "大綜",
+          "grade": ""
+        },
+        {
+          "stock_id": "6214",
+          "name": "精誠",
+          "grade": ""
+        },
+        {
+          "stock_id": "2618",
+          "name": "長榮航",
+          "grade": ""
+        },
+        {
+          "stock_id": "2610",
+          "name": "華航",
+          "grade": ""
+        },
+        {
+          "stock_id": "4961",
+          "name": "天鈺",
+          "grade": ""
+        },
+        {
+          "stock_id": "2597",
+          "name": "潤弘",
+          "grade": ""
+        }
+      ],
+      "left": [
+        {
+          "stock_id": "2355",
+          "name": "敬鵬"
+        },
+        {
+          "stock_id": "6446",
+          "name": "藥華藥"
+        }
+      ]
+    },
+    "BREAKOUT": {
+      "entered": [],
+      "left": []
     }
   }
 }
