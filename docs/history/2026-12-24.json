@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-24",
-  "generated_at": "2026-12-24T15:26:51",
+  "generated_at": "2026-12-25T12:17:29",
   "universe_scanned": 1399,
   "market": {
     "light": "red",
@@ -3381,81 +3381,18 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-23",
+    "vs": "2026-12-24",
     "LEADERS": {
       "entered": [],
       "left": []
     },
     "READY": {
-      "entered": [
-        {
-          "stock_id": "2033",
-          "name": "佳大",
-          "grade": ""
-        },
-        {
-          "stock_id": "2466",
-          "name": "冠西電",
-          "grade": ""
-        },
-        {
-          "stock_id": "6922",
-          "name": "宸曜",
-          "grade": ""
-        }
-      ],
-      "left": [
-        {
-          "stock_id": "6925",
-          "name": "意藍"
-        },
-        {
-          "stock_id": "6140",
-          "name": "訊達"
-        },
-        {
-          "stock_id": "2535",
-          "name": "達欣工"
-        },
-        {
-          "stock_id": "7799",
-          "name": "禾榮科"
-        }
-      ]
+      "entered": [],
+      "left": []
     },
     "BREAKOUT": {
-      "entered": [
-        {
-          "stock_id": "7765",
-          "name": "中華資安",
-          "grade": ""
-        },
-        {
-          "stock_id": "8272",
-          "name": "全景軟體",
-          "grade": ""
-        },
-        {
-          "stock_id": "6214",
-          "name": "精誠",
-          "grade": ""
-        },
-        {
-          "stock_id": "6922",
-          "name": "宸曜",
-          "grade": ""
-        }
-      ],
-      "left": [
-        {
-          "stock_id": "6690",
-          "name": "安碁資訊"
-        },
-        {
-          "stock_id": "2379",
-          "name": "瑞昱"
-        }
-      ]
+      "entered": [],
+      "left": []
     }
   }
 }
